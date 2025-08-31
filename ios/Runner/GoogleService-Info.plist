@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBfIBkbfMaAH-B75j3P5UEMCI3sBztVgDI</string>
+	<key>GCM_SENDER_ID</key>
+	<string>127038920165</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.pinksurfing</string>
+	<key>PROJECT_ID</key>
+	<string>pinksurfing-4fb84</string>
+	<key>STORAGE_BUCKET</key>
+	<string>pinksurfing-4fb84.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:127038920165:ios:8e9c81e67f434dbd2e0b0c</string>
+</dict>
+</plist>

@@ -1,0 +1,37 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background shape -->
+    <item>
+        <shape>
+            <solid android:color="#54595E" /> <!-- Adjust the alpha value for transparency -->
+            <corners
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp"
+                android:topLeftRadius="10dp"
+                android:topRightRadius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Shadow -->
+    <item android:top="1dp" android:right="1dp" android:left="1dp" android:bottom="2dp">
+        <shape>
+            <solid android:color="#20000000" /> <!-- Adjust the alpha value for shadow transparency -->
+            <corners
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp"
+                android:topLeftRadius="10dp"
+                android:topRightRadius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Overlay -->
+    <item>
+        <shape>
+            <solid android:color="#2FFFFFFF" /> <!-- Adjust the alpha value for overlay transparency -->
+            <corners
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp"
+                android:topLeftRadius="10dp"
+                android:topRightRadius="10dp" />
+        </shape>
+    </item>
+</layer-list>

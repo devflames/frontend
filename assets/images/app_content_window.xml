@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright 2019 PLAY DATE. All rights reserved.
+  ~
+  ~ Dissemination of this information or reproduction of this material is strictly forbidden
+  ~ unless prior written permission is obtained from PLAY DATE.
+  ~
+  ~ Created by Dharmalingam Sekar
+  ~ Updated on 6/9/19 3:55 PM
+  -->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/text_15dp" />
+    <solid android:color="@color/colorWindow" />
+    <stroke
+        android:width="1dp"
+        android:color="@color/colorWindowBorder" />
+</shape>

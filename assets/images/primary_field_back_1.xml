@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  ~ Copyright 2020. MOVE ON SENSE. All rights reserved.
+  ~
+  ~ Dissemination of this information or reproduction of this material is strictly
+  ~ forbidden unless prior written permission is obtained from MOVE ON SENSE.
+  ~
+  ~ Created by Dharmalingam Sekar
+  ~ Updated on 31/5/20 11:40 AM
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="3dp" />
+    <solid android:color="@color/colorWhite" />
+    <stroke
+        android:width="0.5dp"
+        android:color="@color/colorGray" />
+</shape>
+

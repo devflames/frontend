@@ -1,0 +1,39 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Black background -->
+    <item>
+        <shape>
+            <solid android:color="@color/colorBlack" />
+            <corners
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp"
+                android:topLeftRadius="10dp"
+                android:topRightRadius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Transparent outer glow (not a real blur) -->
+    <item android:right="4dp" android:top="4dp" android:left="4dp" android:bottom="4dp">
+        <shape>
+            <solid android:color="@android:color/transparent" />
+            <corners
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp"
+                android:topLeftRadius="10dp"
+                android:topRightRadius="10dp" />
+        </shape>
+    </item>
+
+    <!-- White border for neumorphic effect -->
+    <item>
+        <shape>
+            <stroke
+                android:color="@color/colorWhite"
+                android:width="0.7dp" />
+            <corners
+                android:bottomLeftRadius="10dp"
+                android:bottomRightRadius="10dp"
+                android:topLeftRadius="10dp"
+                android:topRightRadius="10dp" />
+        </shape>
+    </item>
+</layer-list>

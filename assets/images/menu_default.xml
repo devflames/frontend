@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright 2020. MOVE ON SENSE. All rights reserved.
+  ~
+  ~ Dissemination of this information or reproduction of this material is strictly
+  ~ forbidden unless prior written permission is obtained from MOVE ON SENSE.
+  ~
+  ~ Created by Dharmalingam Sekar
+  ~ Updated on 31/5/20 1:06 PM
+  -->
+
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/colorWhite" />
+            <corners android:radius="5dp" />
+        </shape>
+    </item>
+    <item
+        android:top="1dp"
+        android:left="1dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/colorBottomMenuBack" />
+            <corners android:radius="5dp" />
+        </shape>
+    </item>
+
+</layer-list>

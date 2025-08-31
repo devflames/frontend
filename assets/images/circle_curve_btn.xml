@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gray shadow. -->
+<item android:right="1dp" android:bottom="1dp">
+    <shape>
+        <solid android:color="#6E7172" />
+        <gradient android:startColor="#6E7172"
+            android:centerColor="#818284"
+            android:endColor="#6E7172"
+            android:gradientRadius="@dimen/_50sdp"
+            android:type="sweep"
+            />
+        <corners android:radius="@dimen/_50sdp" />
+    </shape>
+</item>
+<!-- White foreground. -->
+<item android:top="1dp" android:left="1dp">
+    <shape>
+        <solid android:color="@color/colorCardBackStart" />
+        <corners android:radius="@dimen/_50sdp" />
+    </shape>
+</item>
+</layer-list>

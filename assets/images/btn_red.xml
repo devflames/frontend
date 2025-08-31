@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><!--
+  ~ Copyright 2020. MOVE ON SENSE. All rights reserved.
+  ~
+  ~ Dissemination of this information or reproduction of this material is strictly
+  ~ forbidden unless prior written permission is obtained from MOVE ON SENSE.
+  ~
+  ~ Created by Dharmalingam Sekar
+  ~ Updated on 31/5/20 1:06 PM
+  -->
+
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/_5sdp"/>
+            <solid android:color="@color/colorRedButtonClick" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/_5sdp"/>
+            <solid android:color="@color/colorRedButtonClick" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/_5sdp"/>
+            <solid android:color="@color/colorRedButton" />
+        </shape>
+    </item>
+</selector>

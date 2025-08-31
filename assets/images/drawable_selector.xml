@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright 2019 Mete Messenger All rights reserved.
+  ~
+  ~ Dissemination of this information or reproduction of this material is strictly forbidden
+  ~ unless prior written permission is obtained from Mete Messenger
+  ~
+  ~ Created by Dharmalingam Sekar
+  ~ Updated on 22/8/19 12:50 PM
+  -->
+
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/menu_selection" android:state_checked="true" />
+    <item android:drawable="@drawable/menu_selection" android:state_selected="true" />
+    <item android:drawable="@drawable/menu_default" />
+</selector>

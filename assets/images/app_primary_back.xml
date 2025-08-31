@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright 2019 Mete Messenger All rights reserved.
+  ~
+  ~ Dissemination of this information or reproduction of this material is strictly forbidden
+  ~ unless prior written permission is obtained from Mete Messenger
+  ~
+  ~ Created by Dharmalingam Sekar
+  ~ Updated on 22/8/19 12:50 PM
+  -->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="@color/colorBackStart"
+        android:centerColor="@color/colorBackCenter"
+        android:endColor="@color/colorBackEnd"/>
+</shape>
